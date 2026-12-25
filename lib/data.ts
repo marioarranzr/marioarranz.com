@@ -6,9 +6,17 @@ export const languages = [
 
 export const experience = [
   {
+    company: "AECOM",
+    role: "Senior Software Engineer, AI for Engineering",
+    period: "Dec 2026 - Present",
+    location: "Zug, Switzerland",
+    body: "Building AI and software tools for engineering workflows at a global infrastructure consultancy. Part of the AI for Engineering group, working across the full stack to bring LLM-based capabilities into production.",
+    stack: [],
+  },
+  {
     company: "Deep Impact AG",
     role: "Lead Engineer, multiple client projects",
-    period: "May 2025 - Sep 2026",
+    period: "May 2025 - Oct 2026",
     location: "Winterthur, Zurich, Switzerland",
     body: "Lead engineer on several client projects, owning technical direction and architecture decisions end to end. Designed and integrated multiple LLM providers into production systems. Integrated crypto exchange APIs (Bybit, OKX) for client work in digital asset trading.",
     stack: ["Go", "TypeScript", "Python", "PHP", "React", "GraphQL"],
