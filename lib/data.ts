@@ -10,7 +10,7 @@ export const experience = [
     role: "Senior Software Engineer, AI for Engineering",
     period: "Dec 2026 - Present",
     location: "Zug, Switzerland",
-    body: "Building software tools for large-scale infrastructure projects at a global engineering consultancy. Part of the AI for Engineering group, shipping capabilities into production from architecture and integration through deployment and monitoring.",
+    body: "Building software tools for large-scale infrastructure projects. Part of the AI for Engineering group, shipping capabilities into production from architecture and integration through deployment and monitoring.",
     stack: [],
   },
   {
