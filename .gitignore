@@ -42,3 +42,7 @@ next-env.d.ts
 .kiro/steering/byterover-rules.md
 .qoder/rules/byterover-rules.md
 .augment/rules/byterover-rules.md
+# local PocketBase data and binaries
+/pb_data
+/pocketbase
+/pocketbase_*.zip
