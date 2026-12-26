@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export const metadata: Metadata = {
@@ -31,13 +32,13 @@ export default function TradingBot() {
     <div className="min-h-screen bg-background">
       <header className="sticky top-0 z-20 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="max-w-2xl mx-auto flex h-14 items-center justify-between px-6">
-          <a href="/" className="font-semibold text-sm tracking-tight dark:text-white">
+          <Link href="/" className="font-semibold text-sm tracking-tight dark:text-white">
             marioarranz.com
-          </a>
+          </Link>
           <nav className="flex items-center gap-5 text-sm text-neutral-500 dark:text-neutral-400">
-            <a href="/#projects" className="hover:text-foreground transition-colors">
+            <Link href="/#projects" className="hover:text-foreground transition-colors">
               ← Projects
-            </a>
+            </Link>
             <ThemeToggle />
           </nav>
         </div>
@@ -119,9 +120,9 @@ export default function TradingBot() {
 
         <hr className="border-border/60" />
 
-        <a href="/#projects" className="text-sm text-emerald-600 dark:text-emerald-400 hover:underline">
+        <Link href="/#projects" className="text-sm text-emerald-600 dark:text-emerald-400 hover:underline">
           ← Back to projects
-        </a>
+        </Link>
       </main>
 
       <footer className="max-w-2xl mx-auto px-6 py-8 border-t border-border/40">
