@@ -10,6 +10,15 @@ export const metadata: Metadata = {
   title: "Mario Arranz",
   description:
     "Backend and platform engineer. Payments, AI in production, Zurich. 12+ years shipping systems end to end.",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
