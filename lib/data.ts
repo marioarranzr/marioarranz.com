@@ -54,7 +54,7 @@ export const experience = [
     period: "Mar 2016 - Oct 2017",
     location: "Madrid, Spain",
     body: "Joined in the company's early stages as one of the first engineers, combining full stack development with project management for a cloud ERP focused on pest-control companies. Coordinated customer service, design and development teams.",
-    stack: ["PHP", "JavaScript", "MySQL"],
+    stack: [],
   },
   {
     company: "Amadeus & Tecnilogica",
@@ -62,7 +62,7 @@ export const experience = [
     period: "Sep 2012 - Mar 2016",
     location: "Madrid, Spain",
     body: "Main developer of a management platform for travel agencies at Amadeus. Earlier, software development for the tourism sector (Air Europa, Halcon Viajes) at Tecnilogica, starting as an intern during university.",
-    stack: ["Java", "PHP", "JavaScript"],
+    stack: [],
   },
 ];
 
@@ -71,7 +71,7 @@ export const projects = [
     name: "llm-gateway",
     problem: "OpenAI-compatible proxy in Go: routes across multiple providers (OpenAI, Anthropic), circuit breaker per provider, Redis cache, and per-key daily cost budgets.",
     stack: ["Go", "Redis", "Prometheus", "Docker"],
-    result: "< 5ms added latency, automatic fallback when a provider is down",
+    result: "Automatic fallback when a provider is down",
     repo: "https://github.com/marioarranzr/llm-gateway",
   },
   {
