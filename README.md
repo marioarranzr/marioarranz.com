@@ -30,6 +30,4 @@ Copy `.env.example` to `.env` and fill in your values:
 
 ## Deployment
 
-Hosted on a home NAS via [Coolify](https://coolify.io) (Next.js, port 3000), served through a Cloudflare tunnel (`coolify-nas`). `www` is also routed through the same tunnel.
-
-To deploy: push to `master`. Coolify picks it up and rebuilds automatically.
+Self-hosted with [Coolify](https://coolify.io) behind Cloudflare. Pushing to `master` triggers a new build and deploy.
